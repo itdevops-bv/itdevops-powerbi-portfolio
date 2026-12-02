@@ -103,8 +103,6 @@ The original measure remains numeric, while the display measure handles formatti
 
 ## Data Source & Methodology
 
-## Data Source & Methodology
-
 **Source:** [Our World in Data - Energy Dataset](https://github.com/owid/energy-data)
 
 The dashboard uses historical energy data from Our World in Data (OWID), focusing on the `primary_energy_consumption` indicator, expressed in terawatt-hours (TWh).

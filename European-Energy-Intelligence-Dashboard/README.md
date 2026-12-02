@@ -134,7 +134,7 @@ The dashboard retains the methodology of its imported dataset to maintain consis
 
 ---
 
-## Skillsment
+## Skills Demonstrated
 - DAX measures and dynamic KPI formatting
 - Interactive filtering and visual interactions
 - Historical trend analysis

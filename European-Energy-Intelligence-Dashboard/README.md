@@ -103,19 +103,36 @@ The original measure remains numeric, while the display measure handles formatti
 
 ## Data Source & Methodology
 
+## Data Source & Methodology
+
 **Source:** [Our World in Data - Energy Dataset](https://github.com/owid/energy-data)
 
-The analysis uses the `primary_energy_consumption` field, expressed in terawatt-hours (TWh).
+The dashboard uses historical energy data from Our World in Data (OWID), focusing on the `primary_energy_consumption` indicator, expressed in terawatt-hours (TWh).
 
-- **K:** Thousand
-- **M:** Million
-- **TWh:** Terawatt-hour (1 billion kWh)
+The analysis covers 29 European countries.
 
-Historical KPIs and country rankings represent cumulative energy consumption across available years.
+### Measurement Units
 
-Annual trend charts display consumption per reporting year.
+| Unit | Meaning |
+|---|---|
+| K | Thousand (1,000) |
+| M | Million (1,000,000) |
+| TWh | Terawatt-hour (1 billion kWh) |
 
-**Data limitation:** Historical data availability may differ between countries. Cumulative country rankings should therefore be interpreted with consideration for differences in reporting periods. A common historical period has not yet been validated.
+### Methodology
+
+- Historical KPIs and country rankings represent cumulative primary energy consumption across available reporting years.
+- Annual trend charts display energy consumption per reporting year.
+- Country-level filtering enables interactive analysis while preserving European benchmarking.
+
+### Data Quality & Limitations
+
+- Historical data availability may differ between countries.
+- Differences in reporting periods can influence cumulative country rankings.
+- A common historical reporting period has not yet been validated.
+- OWID has introduced an updated primary energy methodology. Figures from the legacy dataset are not directly comparable with the updated methodology.
+
+The dashboard retains the methodology of its imported dataset to maintain consistency across visualisations.
 
 ---
 

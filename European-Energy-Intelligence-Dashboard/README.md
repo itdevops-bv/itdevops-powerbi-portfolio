@@ -2,7 +2,7 @@
 
 **Power BI | DAX | Data Analytics | Energy Intelligence**
 
-An interactive Power BI dashboard analysing historical primary energy consumption across 29 European countries.
+An interactive Power BI dashboard analysing historical primary energy consumption across 29 European countries over the common reporting period **1990–2024**.
 
 The project focuses on long-term energy trends, country benchmarking and interactive data exploration.
 
@@ -22,9 +22,12 @@ The dashboard transforms historical European energy data into an interactive ana
 
 It enables users to explore energy consumption trends, identify the largest historical energy consumers and compare consumption patterns between countries.
 
+A data quality assessment was performed to establish a consistent reporting period across all 29 countries, ensuring more meaningful historical comparisons.
+
 ### Key Features
 
 - Historical primary energy consumption across 29 European countries
+- Validated common reporting period (1990–2024)
 - Dynamic KPIs with automatic K/M formatting
 - Interactive country selection
 - Annual energy consumption trends
@@ -38,16 +41,18 @@ It enables users to explore energy consumption trends, identify the largest hist
 
 | KPI | Description |
 |---|---|
-| Historical Primary Energy Consumption | Cumulative energy consumption across the selected countries and available years |
+| Historical Primary Energy Consumption | Cumulative energy consumption across the selected countries for 1990–2024 |
 | Countries Covered | Number of countries included in the current selection |
 
 ### Dynamic KPI Examples
 
 | Country Selection | Energy Consumption |
 |---|---|
-| All Countries | 1.17M TWh |
-| Belgium | 38K TWh |
-| Germany | 232K TWh |
+| All Countries | 732K TWh |
+| Belgium | 25K TWh |
+| Germany | 135K TWh |
+
+All values represent cumulative primary energy consumption over the common reporting period **1990–2024 (35 years)**.
 
 A custom DAX measure automatically adjusts the KPI display between thousands (K) and millions (M).
 
@@ -80,6 +85,8 @@ European Historical Energy Use =
 SUM('owid-energy-data'[primary_energy_consumption])
 ```
 
+The measure calculates primary energy consumption within the active filter context, including the report's 1990–2024 page filter.
+
 **Dynamic KPI Formatting**
 
 ```dax
@@ -97,7 +104,7 @@ RETURN
     )
 ```
 
-The original measure remains numeric, while the display measure handles formatting.
+The original measure remains numeric, while the display measure handles dynamic formatting.
 
 ---
 
@@ -107,7 +114,7 @@ The original measure remains numeric, while the display measure handles formatti
 
 The dashboard uses historical energy data from Our World in Data (OWID), focusing on the `primary_energy_consumption` indicator, expressed in terawatt-hours (TWh).
 
-The analysis covers 29 European countries.
+The analysis covers 29 European countries over the common reporting period **1990–2024**.
 
 ### Measurement Units
 
@@ -119,26 +126,48 @@ The analysis covers 29 European countries.
 
 ### Methodology
 
-- Historical KPIs and country rankings represent cumulative primary energy consumption across available reporting years.
-- Annual trend charts display energy consumption per reporting year.
+- All 29 countries are compared over the same 35-year period (1990–2024).
+- Historical KPIs and country rankings represent cumulative primary energy consumption over this period.
+- Annual trend charts display consumption per reporting year.
 - Country-level filtering enables interactive analysis while preserving European benchmarking.
 
-### Data Quality & Limitations
+### Data Quality & Validation
 
-- Historical data availability may differ between countries.
-- Differences in reporting periods can influence cumulative country rankings.
-- A common historical reporting period has not yet been validated.
-- OWID has introduced an updated primary energy methodology. Figures from the legacy dataset are not directly comparable with the updated methodology.
+A data quality assessment was performed to verify historical reporting periods and identify missing annual observations.
+
+**Validation results:**
+
+| Historical Data Availability | Countries |
+|---|---|
+| 1965–2024 | 24 |
+| 1985–2024 | 3 |
+| 1990–2024 | 2 |
+| **Total** | **29** |
+
+**Common reporting period:** 1990–2024 (35 years)
+
+**Missing annual observations within the common period:** 0
+
+The dashboardiod to ensure consistent historical comparisons.
+
+### Data Limitations
+
+Our World in Data has introduced an updated primary energy methodology.
+
+Figures from the legacy dataset are not directly comparable with figures calculated using the updated methodology.
 
 The dashboard retains the methodology of its imported dataset to maintain consistency across visualisations.
 
 ---
 
 ## Skills Demonstrated
+
+- Power BI dashboard development
 - DAX measures and dynamic KPI formatting
 - Interactive filtering and visual interactions
 - Historical trend analysis
 - Country benchmarking
+- Data quality assessment and validation
 - Data visualisation and reporting
 
 ---

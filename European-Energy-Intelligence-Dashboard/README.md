@@ -12,7 +12,7 @@ Developed as part of the **ItDevOPS bv Power BI & Data Analytics Portfolio**.
 
 ## Dashboard Preview
 
-![European Energy Intelligence Dashboard](./Energy-dashboard.png)
+![European Energy Intelligence Dashboard](Energy-dashboard.png)
 
 ---
 
@@ -22,7 +22,7 @@ The dashboard transforms historical European energy data into an interactive ana
 
 It enables users to explore energy consumption trends, identify the largest historical energy consumers and compare consumption patterns between countries.
 
-A data quality assessment was performed to establish a consistent reporting period across all 29 countries, ensuring more meaningful historical comparisons.
+A data quality assessment was performed to establish a consistent reporting period across all 29 countries, enabling more meaningful historical comparisons.
 
 ### Key Features
 
@@ -122,11 +122,7 @@ The analysis covers 29 European countries over the common reporting period **199
 |---|---|
 | K | Thousand (1,000) |
 | M | Million (1,000,000) |
-| TWh | Terawatt-hour (1 billion kWh) |
-
-### Methodology
-
-- All 29 countries are compared over the same 35-year period (1990–2024).
+| TWh | Terawatt All 29 countries are compared over the same 35-year period (1990–2024).
 - Historical KPIs and country rankings represent cumulative primary energy consumption over this period.
 - Annual trend charts display consumption per reporting year.
 - Country-level filtering enables interactive analysis while preserving European benchmarking.
@@ -138,7 +134,7 @@ A data quality assessment was performed to verify historical reporting periods a
 **Validation results:**
 
 | Historical Data Availability | Countries |
-|---|---|
+|---|---:|
 | 1965–2024 | 24 |
 | 1985–2024 | 3 |
 | 1990–2024 | 2 |
@@ -148,7 +144,7 @@ A data quality assessment was performed to verify historical reporting periods a
 
 **Missing annual observations within the common period:** 0
 
-The dashboardiod to ensure consistent historical comparisons.
+The dashboard applies the validated common reporting period to ensure consistent historical comparisons.
 
 ### Data Limitations
 

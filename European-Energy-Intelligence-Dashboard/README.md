@@ -12,7 +12,7 @@ Developed as part of the **ItDevOPS bv Power BI & Data Analytics Portfolio**.
 
 ## Dashboard Preview
 
-![European Energy Intelligence Dashboard (1990–2024)](./Energy-dashboard.png)
+![European Energy Intelligence Dashboard](Energy-dashboard.png)
 
 ---
 

@@ -122,7 +122,11 @@ The analysis covers 29 European countries over the common reporting period **199
 |---|---|
 | K | Thousand (1,000) |
 | M | Million (1,000,000) |
-| TWh | Terawatt All 29 countries are compared over the same 35-year period (1990–2024).
+| TWh | Terawatt-hour (1 billion kWh) |
+
+### Methodology
+
+- All 29 countries are compared over the same 35-year period (1990–2024).
 - Historical KPIs and country rankings represent cumulative primary energy consumption over this period.
 - Annual trend charts display consumption per reporting year.
 - Country-level filtering enables interactive analysis while preserving European benchmarking.
